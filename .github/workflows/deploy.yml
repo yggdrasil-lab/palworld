@@ -45,4 +45,4 @@ jobs:
         run: |
           curl -fsSL https://raw.githubusercontent.com/yggdrasil-lab/yggdrasil-os/main/deploy/verify_convergence.sh -o /tmp/verify_convergence.sh
           chmod +x /tmp/verify_convergence.sh
-          /tmp/verify_convergence.sh "palworld" palworld_palworld-server
+          /tmp/verify_convergence.sh --timeout 600 "palworld" palworld_palworld-server
